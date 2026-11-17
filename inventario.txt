@@ -1,0 +1,5 @@
+INV1
+COC-001;Coca-Cola;16.00;28
+PAP-002;sabritas;18.00;34
+GAG-003;Principes;21.00;55
+GUG-022;Tostitos;23.20;48
